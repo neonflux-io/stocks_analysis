@@ -23,6 +23,8 @@ from src.signals.breadth.config import WEIGHTING_CHOICES, BreadthConfig
 from src.foundation.market_common import derived_db
 
 
+import utils.transport
+import utils.session
 def run_for_index(raw_conn, derived_conn, index_name: str, config: BreadthConfig, start, end):
     breadth = compute_breadth(raw_conn, index_name, config, start=start, end=end)
     if breadth.empty:
