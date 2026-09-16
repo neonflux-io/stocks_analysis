@@ -54,7 +54,6 @@ stocks_analysis_venv/
 *.ipynb_checkpoints/
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -79,7 +78,6 @@ logs/
 .claude/settings.local.json
 
 # API keys and secrets
-.env
 secrets.json
 config.local.yaml
 
@@ -92,3 +90,9 @@ config.local.yaml
 tmp/
 temp/
 *.tmp
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
